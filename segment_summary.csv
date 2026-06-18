@@ -1,0 +1,6 @@
+segment_name,customers,avg_recency,avg_frequency,avg_monetary
+At Risk,1107,89.08,2.71,2014.51
+Champions,440,19.9,7.35,5679.8
+Dormant Customers,425,272.6,2.86,2119.88
+Loyal Customers,292,46.89,6.44,4550.14
+Service Risk,136,138.29,4.99,3580.32
